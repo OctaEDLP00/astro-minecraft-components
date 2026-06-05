@@ -1,0 +1,292 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-mc-core-green-950: oklch(14.282% 0.04824 142.821);
+  --color-mc-core-green-900: oklch(21.451% 0.06341 141.654);
+  --color-mc-core-green-800: oklch(28.824% 0.08215 140.912);
+  --color-mc-core-green-700: oklch(36.195% 0.10182 140.072);
+  --color-mc-core-green-600: oklch(44.809% 0.12056 139.421);
+  --color-mc-core-green-500: oklch(54.976% 0.14772 139.535);
+  --color-mc-core-green-400: oklch(64.626% 0.16835 138.738);
+  --color-mc-core-green-300: oklch(73.679% 0.17925 137.906);
+  --color-mc-core-green-200: oklch(79.673% 0.16912 136.899);
+  --color-mc-core-green-100: oklch(84.15% 0.14141 135.824);
+  --color-mc-core-green-50: oklch(91.824% 0.07241 134.432);
+
+  --color-mc-core-grey-950: oklch(11.412% 0.00142 50.114);
+  --color-mc-core-grey-900: oklch(15.824% 0.00194 49.321);
+  --color-mc-core-grey-800: oklch(19.102% 0.00231 48.876);
+  --color-mc-core-grey-700: oklch(22.351% 0.00287 48.264);
+  --color-mc-core-grey-600: oklch(26.211% 0.0035 48.264);
+  --color-mc-core-grey-500: oklch(34.829% 0.00585 33.976);
+  --color-mc-core-grey-400: oklch(51.132% 0.00892 29.294);
+  --color-mc-core-grey-300: oklch(71.394% 0.01409 26.912);
+  --color-mc-core-grey-200: oklch(83.099% 0.01414 24.937);
+  --color-mc-core-grey-100: oklch(92.735% 0.00957 20.406);
+  --color-mc-core-grey-50: oklch(96.128% 0.00423 19.406);
+
+  --color-mc-vanilla-green-950: oklch(12.282% 0.0422 158.112);
+  --color-mc-vanilla-green-900: oklch(19.451% 0.0584 155.432);
+  --color-mc-vanilla-green-800: oklch(26.824% 0.0781 152.808);
+  --color-mc-vanilla-green-700: oklch(34.195% 0.0968 148.072);
+  --color-mc-vanilla-green-600: oklch(44.809% 0.12056 145.072);
+  --color-mc-vanilla-green-500: oklch(54.976% 0.14772 142.535);
+  --color-mc-vanilla-green-400: oklch(64.626% 0.16835 140.738);
+  --color-mc-vanilla-green-300: oklch(73.679% 0.17925 139.906);
+  --color-mc-vanilla-green-200: oklch(79.673% 0.16912 137.899);
+  --color-mc-vanilla-green-100: oklch(84.15% 0.14141 135.978);
+  --color-mc-vanilla-green-50: oklch(91.824% 0.0724 133.432);
+
+  --color-mc-vanilla-brown-950: oklch(16.214% 0.02145 44.214);
+  --color-mc-vanilla-brown-900: oklch(21.102% 0.02874 45.876);
+  --color-mc-vanilla-brown-800: oklch(24.851% 0.03412 46.543);
+  --color-mc-vanilla-brown-700: oklch(28.432% 0.04021 47.113);
+  --color-mc-vanilla-brown-600: oklch(32.787% 0.04767 48.321);
+  --color-mc-vanilla-brown-500: oklch(41.297% 0.06114 49.964);
+  --color-mc-vanilla-brown-400: oklch(49.006% 0.07066 53.396);
+  --color-mc-vanilla-brown-300: oklch(55.669% 0.07777 54.894);
+  --color-mc-vanilla-brown-200: oklch(62.235% 0.08274 57.188);
+  --color-mc-vanilla-brown-100: oklch(68.757% 0.08512 59.626);
+  --color-mc-vanilla-brown-50: oklch(78.124% 0.06256 59.626);
+
+  --color-mc-vanilla-blue-950: oklch(16.214% 0.08842 265.112);
+  --color-mc-vanilla-blue-900: oklch(22.412% 0.12412 264.432);
+  --color-mc-vanilla-blue-800: oklch(27.102% 0.15215 263.808);
+  --color-mc-vanilla-blue-700: oklch(32.351% 0.17824 263.438);
+  --color-mc-vanilla-blue-600: oklch(38.628% 0.20401 263.438);
+  --color-mc-vanilla-blue-500: oklch(44.272% 0.21713 262.729);
+  --color-mc-vanilla-blue-400: oklch(50.033% 0.21573 261.534);
+  --color-mc-vanilla-blue-300: oklch(56.56% 0.20242 259.711);
+  --color-mc-vanilla-blue-200: oklch(63.192% 0.18017 257.806);
+  --color-mc-vanilla-blue-100: oklch(69.933% 0.15262 256.522);
+  --color-mc-vanilla-blue-50: oklch(94.124% 0.03842 258.114);
+
+  --color-mc-vanilla-grey-950: oklch(11.412% 0.0014 51.432);
+  --color-mc-vanilla-grey-900: oklch(15.824% 0.0019 49.876);
+  --color-mc-vanilla-grey-800: oklch(19.102% 0.0023 48.912);
+  --color-mc-vanilla-grey-700: oklch(22.351% 0.0028 48.264);
+  --color-mc-vanilla-grey-600: oklch(26.211% 0.0035 48.264);
+  --color-mc-vanilla-grey-500: oklch(34.829% 0.00585 33.976);
+  --color-mc-vanilla-grey-400: oklch(51.132% 0.00892 48.294);
+  --color-mc-vanilla-grey-300: oklch(71.394% 0.01409 40.912);
+  --color-mc-vanilla-grey-200: oklch(83.099% 0.01414 45.937);
+  --color-mc-vanilla-grey-100: oklch(92.735% 0.00957 41.406);
+  --color-mc-vanilla-grey-50: oklch(96.128% 0.0042 41.406);
+
+  --color-mc-vanilla-coldgrey-950: oklch(14.214% 0.00742 275.112);
+  --color-mc-vanilla-coldgrey-900: oklch(18.412% 0.01014 274.432);
+  --color-mc-vanilla-coldgrey-800: oklch(22.102% 0.01312 273.808);
+  --color-mc-vanilla-coldgrey-700: oklch(26.351% 0.01624 273.175);
+  --color-mc-vanilla-coldgrey-600: oklch(30.687% 0.02029 273.175);
+  --color-mc-vanilla-coldgrey-500: oklch(38.005% 0.02489 269.736);
+  --color-mc-vanilla-coldgrey-400: oklch(44.665% 0.03096 268.434);
+  --color-mc-vanilla-coldgrey-300: oklch(50.545% 0.03615 271.229);
+  --color-mc-vanilla-coldgrey-200: oklch(56.098% 0.03853 270.653);
+  --color-mc-vanilla-coldgrey-100: oklch(63.147% 0.03915 269.663);
+  --color-mc-vanilla-coldgrey-50: oklch(75.124% 0.04104 265.112);
+
+  --color-mc-legends-light-blue-950: oklch(26.214% 0.04142 242.112);
+  --color-mc-legends-light-blue-900: oklch(36.412% 0.05814 240.432);
+  --color-mc-legends-light-blue-800: oklch(46.102% 0.07612 239.108);
+  --color-mc-legends-light-blue-700: oklch(56.351% 0.09824 238.324);
+  --color-mc-legends-light-blue-600: oklch(66.006% 0.12793 238.324);
+  --color-mc-legends-light-blue-500: oklch(73.852% 0.12937 229.104);
+  --color-mc-legends-light-blue-400: oklch(81.572% 0.13029 222.238);
+  --color-mc-legends-light-blue-300: oklch(85.008% 0.11062 219.292);
+  --color-mc-legends-light-blue-200: oklch(88.583% 0.08659 217.344);
+  --color-mc-legends-light-blue-100: oklch(91.921% 0.07156 210.418);
+  --color-mc-legends-light-blue-50: oklch(96.124% 0.02842 208.432);
+
+  --color-mc-legends-dark-blue-950: oklch(8.214% 0.02842 255.112);
+  --color-mc-legends-dark-blue-900: oklch(11.412% 0.04114 256.432);
+  --color-mc-legends-dark-blue-800: oklch(14.102% 0.05212 258.108);
+  --color-mc-legends-dark-blue-700: oklch(17.351% 0.06424 259.217);
+  --color-mc-legends-dark-blue-600: oklch(19.439% 0.07612 259.217);
+  --color-mc-legends-dark-blue-500: oklch(27.048% 0.11258 260.375);
+  --color-mc-legends-dark-blue-400: oklch(34.034% 0.13546 259.357);
+  --color-mc-legends-dark-blue-300: oklch(40.436% 0.18676 261.994);
+  --color-mc-legends-dark-blue-200: oklch(50.512% 0.1918 258.573);
+  --color-mc-legends-dark-blue-100: oklch(60.375% 0.196 254.593);
+  --color-mc-legends-dark-blue-50: oklch(92.124% 0.04842 252.114);
+
+  --mc-legends-ultra-dark-blue: #071927;
+  --mc-legends-ultra-dark-orange: #271505;
+  --mc-core-rich-black: #000;
+  --mc-core-off-black: #171615;
+  --mc-core-white: #fff;
+  --mc-core-off-white: #fcf5f1;
+
+  --color-mc-legends-light-orange-950: oklch(26.412% 0.0581 50.112);
+  --color-mc-legends-light-orange-900: oklch(34.824% 0.0764 51.432);
+  --color-mc-legends-light-orange-800: oklch(46.102% 0.1032 52.108);
+  --color-mc-legends-light-orange-700: oklch(56.351% 0.1284 52.727);
+  --color-mc-legends-light-orange-600: oklch(67.043% 0.15723 52.727);
+  --color-mc-legends-light-orange-500: oklch(73.156% 0.14722 63.077);
+  --color-mc-legends-light-orange-400: oklch(79.392% 0.14283 74.844);
+  --color-mc-legends-light-orange-300: oklch(84.12% 0.13417 82.363);
+  --color-mc-legends-light-orange-200: oklch(88.046% 0.12656 88.37);
+  --color-mc-legends-light-orange-100: oklch(91.185% 0.10024 88.791);
+  --color-mc-legends-light-orange-50: oklch(94.815% 0.0612 90.214);
+
+  --color-mc-dungeons-orange-950: oklch(24.112% 0.0681 40.214);
+  --color-mc-dungeons-orange-900: oklch(32.824% 0.0894 41.876);
+  --color-mc-dungeons-orange-800: oklch(43.102% 0.1112 42.902);
+  --color-mc-dungeons-orange-700: oklch(52.351% 0.1484 43.721);
+  --color-mc-dungeons-orange-600: oklch(63.119% 0.18015 43.721);
+  --color-mc-dungeons-orange-500: oklch(72.217% 0.18741 48.486);
+  --color-mc-dungeons-orange-400: oklch(79.16% 0.16617 68.612);
+  --color-mc-dungeons-orange-300: oklch(85.082% 0.16477 85.047);
+  --color-mc-dungeons-orange-200: oklch(89.408% 0.15348 93.03);
+  --color-mc-dungeons-orange-100: oklch(94.791% 0.14165 103.143);
+  --color-mc-dungeons-orange-50: oklch(97.125% 0.0821 105.432);
+
+  --color-mc-dungeons-red-950: oklch(16.214% 0.04842 30.114);
+  --color-mc-dungeons-red-900: oklch(21.412% 0.06812 31.225);
+  --color-mc-dungeons-red-800: oklch(27.102% 0.08914 31.876);
+  --color-mc-dungeons-red-700: oklch(34.351% 0.11424 32.216);
+  --color-mc-dungeons-red-600: oklch(42.649% 0.15045 32.784);
+  --color-mc-dungeons-red-500: oklch(50.813% 0.17575 33.174);
+  --color-mc-dungeons-red-400: oklch(58.761% 0.2017 34.465);
+  --color-mc-dungeons-red-300: oklch(66.368% 0.22528 36.029);
+  --color-mc-dungeons-red-200: oklch(70.755% 0.18967 38.84);
+  --color-mc-dungeons-red-100: oklch(76.591% 0.14908 42.376);
+  --color-mc-dungeons-red-50: oklch(80.124% 0.03842 45.112);
+
+  --color-mc-dungeons-mulberry-950: oklch(8.211% 0.0125 324.112);
+  --color-mc-dungeons-mulberry-900: oklch(11.412% 0.0182 325.432);
+  --color-mc-dungeons-mulberry-800: oklch(13.624% 0.0221 326.108);
+  --color-mc-dungeons-mulberry-700: oklch(15.851% 0.0264 326.703);
+  --color-mc-dungeons-mulberry-600: oklch(18.173% 0.03037 326.703);
+  --color-mc-dungeons-mulberry-500: oklch(24.196% 0.06315 337.923);
+  --color-mc-dungeons-mulberry-400: oklch(29.517% 0.09869 353.881);
+  --color-mc-dungeons-mulberry-300: oklch(30.313% 0.10516 353.058);
+  --color-mc-dungeons-mulberry-200: oklch(35.255% 0.1295 357.214);
+  --color-mc-dungeons-mulberry-100: oklch(38.234% 0.14378 359.876);
+  --color-mc-dungeons-mulberry-50: oklch(42.312% 0.1512 360);
+
+  --color-mc-realms-deep-blue-950: oklch(4.124% 0.0194 278.112);
+  --color-mc-realms-deep-blue-900: oklch(7.215% 0.0381 277.432);
+  --color-mc-realms-deep-blue-800: oklch(9.824% 0.0582 276.808);
+  --color-mc-realms-deep-blue-700: oklch(12.501% 0.0788 276.641);
+  --color-mc-realms-deep-blue-600: oklch(19.472% 0.11795 274.459);
+  --color-mc-realms-deep-blue-500: oklch(29.64% 0.17328 276.379);
+  --color-mc-realms-deep-blue-400: oklch(39.009% 0.20531 282.8);
+  --color-mc-realms-deep-blue-300: oklch(48.797% 0.20943 289.569);
+  --color-mc-realms-deep-blue-200: oklch(61.096% 0.17592 294.879);
+  --color-mc-realms-deep-blue-100: oklch(76.551% 0.10418 299.224);
+  --color-mc-realms-deep-blue-50: oklch(88.124% 0.0521 301.112);
+
+  --color-mc-realms-pink-950: oklch(16.214% 0.0781 328.112);
+  --color-mc-realms-pink-900: oklch(22.412% 0.1014 329.432);
+  --color-mc-realms-pink-800: oklch(28.102% 0.1312 329.808);
+  --color-mc-realms-pink-700: oklch(33.351% 0.1584 330.423);
+  --color-mc-realms-pink-600: oklch(41.525% 0.18893 331.876);
+  --color-mc-realms-pink-500: oklch(49.452% 0.22131 333.752);
+  --color-mc-realms-pink-400: oklch(60.258% 0.25734 338.179);
+  --color-mc-realms-pink-300: oklch(65.005% 0.25283 339.393);
+  --color-mc-realms-pink-200: oklch(71.44% 0.21916 341.712);
+  --color-mc-realms-pink-100: oklch(79.973% 0.15369 343.609);
+  --color-mc-realms-pink-50: oklch(81.245% 0.0821 345.432);
+
+  --color-mc-market-gold-950: oklch(16.214% 0.03824 58.112);
+  --color-mc-market-gold-900: oklch(24.412% 0.05614 59.432);
+  --color-mc-market-gold-800: oklch(33.102% 0.07812 59.808);
+  --color-mc-market-gold-700: oklch(41.351% 0.09224 60.456);
+  --color-mc-market-gold-600: oklch(51.029% 0.1135 60.456);
+  --color-mc-market-gold-500: oklch(62.721% 0.12799 70.972);
+  --color-mc-market-gold-400: oklch(74.108% 0.14553 79.733);
+  --color-mc-market-gold-300: oklch(85.082% 0.16477 85.047);
+  --color-mc-market-gold-200: oklch(89.408% 0.15348 93.03);
+  --color-mc-market-gold-100: oklch(94.791% 0.14165 103.143);
+  --color-mc-market-gold-50: oklch(97.124% 0.04842 105.112);
+
+  --color-mc-market-grey-950: oklch(12.451% 0.00214 49.824);
+  --color-mc-market-grey-900: oklch(16.824% 0.00287 46.112);
+  --color-mc-market-grey-800: oklch(20.102% 0.00315 44.351);
+  --color-mc-market-grey-700: oklch(23.351% 0.00342 42.876);
+  --color-mc-market-grey-600: oklch(26.211% 0.0035 48.264);
+  --color-mc-market-grey-500: oklch(34.829% 0.00585 33.976);
+  --color-mc-market-grey-400: oklch(51.132% 0.00892 48.294);
+  --color-mc-market-grey-300: oklch(71.394% 0.01409 40.912);
+  --color-mc-market-grey-200: oklch(83.099% 0.01414 45.937);
+  --color-mc-market-grey-100: oklch(92.735% 0.00957 41.406);
+  --color-mc-market-grey-50: oklch(96.412% 0.00614 38.214);
+
+  /* Shadows - Classic 3D Bevel Effects */
+  --shadow-mc-button:
+    inset -2px -2px 0px var(--color-mc-gray-border-dark),
+    inset 2px 2px 0px var(--color-mc-gray-border-light);
+
+  --shadow-mc-button-hover:
+    inset -2px -2px 0px oklch(23.503% 0.00003 271.152),
+    inset 2px 2px 0px var(--color-mc-button-hover);
+
+  /* Common UI Elements */
+  --shadow-mc-input: inset 0 2px 4px oklch(0% 0 0 / 0.5);
+
+  --mc-core-gradient-dark-grey: linear-gradient(
+    180deg,
+    var(--color-mc-core-grey-500),
+    var(--color-mc-core-grey-600) 50%,
+    var(--mc-core-off-black)
+  );
+  --mc-core-gradient-light-grey: linear-gradient(
+    180deg,
+    var(--mc-core-off-white),
+    var(--color-mc-vanilla-grey-100) 50%,
+    var(--color-mc-vanilla-grey-200)
+  );
+  --mc-core-gradient-green: linear-gradient(
+    180deg,
+    var(--color-mc-vanilla-green-300),
+    var(--color-mc-vanilla-green-400) 50%,
+    var(--color-mc-vanilla-green-500)
+  );
+  --mc-marketplace-gradient-gold: linear-gradient(
+    270deg,
+    var(--color-mc-marketplace-gold-100),
+    var(--color-mc-marketplace-gold-300)
+  );
+
+  /* Typography */
+  --font-mc-default:
+    'Noto Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-mc-gellix:
+    'Gellix', 'Noto Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-mc-vanilla:
+    'MinecraftTenv2', 'MinecraftTen', 'Noto Sans', 'Helvetica Neue', Helvetica,
+    Arial, sans-serif;
+  --font-mc-dungeons:
+    'Minecraft-Fivev2', 'Noto Sans', 'Helvetica Neue', Helvetica, Arial,
+    sans-serif;
+  --font-mc-dungeons2:
+    'MinecraftSixteen', 'Noto Sans', 'Helvetica Neue', Helvetica, Arial,
+    sans-serif;
+  --font-mc-realms:
+    'MinecraftTenv2', 'MinecraftTen', 'Noto Sans', 'Helvetica Neue', Helvetica,
+    Arial, sans-serif;
+  --font-mc-legends:
+    'MinecraftSeven-v2', 'MinecraftSeven', 'Noto Sans', 'Helvetica Neue',
+    Helvetica, Arial, sans-serif;
+  --font-mc-text-highlight:
+    'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New',
+    monospace;
+}
+
+/* Efecto de borde para inputs y selects */
+@utility mc-border-solid {
+  border: 2px solid var(--color-mc-input-border);
+  transition: border-color 0.2s;
+
+  &:focus {
+    border-color: var(--color-mc-core-green-500);
+    outline: none;
+  }
+}
+
+/* Base font loading */
+@font-face {
+  font-family: 'Minecraft';
+  src: url('/fonts/minecraft.woff2') format('woff2');
+  font-display: swap;
+}

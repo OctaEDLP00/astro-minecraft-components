@@ -1,0 +1,25 @@
+---
+import type { HTMLAttributes } from 'astro/types'
+
+interface Props extends HTMLAttributes<'input'> {
+  label: string
+  required?: boolean | null | undefined
+}
+
+const { label, required, type = 'text', ...props } = Astro.props
+---
+
+<div class="flex flex-col gap-2 font-gellix">
+  <label
+    for={Astro.props.name || Astro.props.id}
+    class="text-white text-sm font-bold uppercase tracking-wide"
+  >
+    {label}
+    {required && <span class="text-red-500">*</span>}
+  </label>
+  <input
+    type={type}
+    {...props}
+    class="bg-mc-input-bg text-white px-4 py-3 mc-border-solid shadow-mc-input"
+  />
+</div>

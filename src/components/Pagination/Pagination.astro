@@ -1,0 +1,26 @@
+---
+/** @param {number} current - Active page */
+const pages = [1, 2, 3, 4]
+---
+
+<nav class="flex items-center gap-2 font-gellix text-white">
+  <span class="cursor-pointer px-2 opacity-50 hover:opacity-100 italic">‹</span>
+  {
+    pages.map((p) => (
+      <button
+        class:list={[
+          'w-10 h-10 border transition-colors',
+          p === 1
+            ? 'border-mc-green-bright text-white'
+            : 'border-mc-input-border text-gray-400 hover:border-white',
+        ]}
+      >
+        {p}
+      </button>
+    ))
+  }
+  <span class="mx-2">of {pages.at(-1)}</span>
+  <span class="cursor-pointer px-2 hover:text-mc-green-bright tracking-tighter"
+    >›</span
+  >
+</nav>

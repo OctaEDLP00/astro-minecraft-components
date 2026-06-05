@@ -1,0 +1,17 @@
+---
+import { Code } from 'astro-expressive-code/components'
+interface Props {
+  /** The current version of the library */
+  version?: string
+  /** The pnpm installation command text */
+  installCommand?: string
+}
+
+const { installCommand = 'pnpm astro add astro-minecraft-components' } =
+  Astro.props
+---
+
+<header class="flex">
+  <h1>Minecraft Components Astro</h1>
+  <Code code={installCommand} lang="shell" />
+</header>

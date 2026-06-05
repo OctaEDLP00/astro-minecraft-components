@@ -1,0 +1,33 @@
+---
+import type { HTMLAttributes } from 'astro/types'
+import { tranformToLowerCase } from './Select.ts'
+interface Props extends HTMLAttributes<'select'> {
+  defaultOption?: string | null | undefined
+  /**
+   * @description ES-es [Modern Select](https://lenguajehtml.com/html/formularios/personalizar-etiqueta-select/)
+   * @description EN-en [Modern Select](https://lenguajehtml.com/html/formularios/personalizar-etiqueta-select/)
+   */
+  newSelect?: boolean | null | undefined
+}
+const { defaultOption, newSelect ,...props } = Astro.props
+---
+
+<select class:list={[]} {...props}>
+  {
+    defaultOption && (
+      <option
+        value={tranformToLowerCase(defaultOption)}
+        disabled
+        selected
+      >
+        {defaultOption}
+      </option>
+    )
+  }
+  {
+    !newSelect ? <slot /> : (
+      <button>{<slot name='textButton' />}</button>
+      <slot name='options'/>
+    )
+  }
+</select>

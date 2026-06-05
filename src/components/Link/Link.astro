@@ -1,0 +1,29 @@
+---
+import type { HTMLAttributes } from 'astro/types'
+
+type Anchor = HTMLAttributes<'a'>
+type AnchorHref = Pick<Anchor, 'href'>['href']
+
+interface Props extends Omit<Anchor, 'href'> {
+  to: AnchorHref
+  asIcon?: boolean | null | undefined
+}
+
+const { to, asIcon } = Astro.props
+---
+
+<a
+  href={to}
+  class="group inline-flex items-center gap-4 bg-mc-green px-8 py-3 text-white font-mc-five uppercase tracking-tighter hover:bg-mc-green-bright transition-colors"
+>
+  <span class="text-xl">
+    <slot />
+  </span>
+  {
+    !asIcon ? (
+      <span class="text-2xl opacity-80 group-hover:translate-x-1 transition-transform">
+        ›
+      </span>
+    ) : null
+  }
+</a>

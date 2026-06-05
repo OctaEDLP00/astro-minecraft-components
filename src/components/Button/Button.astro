@@ -1,0 +1,32 @@
+---
+import type { HTMLAttributes } from 'astro/types'
+import {
+  BUTTONS_VARIANTS,
+  type ButtonVariant,
+  baseStyles,
+  variantStyles,
+} from './Button.ts'
+
+export interface Props extends HTMLAttributes<'button'> {
+  label: string
+  variant: ButtonVariant
+}
+
+const {
+  label,
+  variant = BUTTONS_VARIANTS['PRIMARY'],
+  disabled = false,
+} = Astro.props
+---
+
+<button
+  class:list={[
+    baseStyles,
+    variantStyles[variant],
+    { 'opacity-50 cursor-not-allowed': disabled },
+  ]}
+>
+  <span class="drop-shadow-[2px_2px_0px_rgba(0,0,0,0.5)]">
+    {label}
+  </span>
+</button>
